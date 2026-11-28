@@ -29,7 +29,13 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "1.6",
+        "title": "Zaznaczanie, widoczność i wyszukiwanie poleceń",
+        "description": "Wybór ścian, krawędzi i profili, filtry zaznaczenia, wybór obiektów nakładających się, ukrywanie brył, menu kontekstowe i wyszukiwanie poleceń. Ćwiczenie na gotowej bryle.",
+        "ready": false,
+        "id": "1.6"
+      },
+      {
+        "id": "1.7",
         "title": "Ćwiczenie podsumowujące",
         "ready": false
       }
@@ -55,17 +61,41 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "2.4",
+        "title": "Wymiarowanie precyzyjne i wymiary odniesienia",
+        "description": "Wymiary liniowe, odległości osi, średnice, promienie, kąty; wymiar sterujący i odniesienia, odniesienie do początku układu.",
+        "ready": false,
+        "id": "2.4"
+      },
+      {
+        "id": "2.5",
         "title": "Wiązania geometryczne",
         "ready": false
       },
       {
-        "id": "2.5",
+        "title": "Geometria konstrukcyjna i zamysł projektowy",
+        "description": "Osie, linie pomocnicze, symetria, zależności zamiast powtarzanych wymiarów, wybór bazy wymiarowej i przewidywalne zmiany geometrii.",
+        "ready": false,
+        "id": "2.6"
+      },
+      {
+        "title": "Diagnoza niedomkniętych i nadmiernie związanych szkiców",
+        "description": "Kolory geometrii, stopnie swobody, wykrywanie przerw i nakładania linii, sprzeczne więzy, usuwanie nadmiarowych wymiarów i test przez przeciąganie.",
+        "ready": false,
+        "id": "2.7"
+      },
+      {
+        "id": "2.8",
         "title": "Przycinanie i odsunięcie",
         "ready": false
       },
       {
-        "id": "2.6",
+        "title": "Rzutowanie geometrii i pierwsze parametry",
+        "description": "Przenoszenie krawędzi do szkicu, zależności z geometrią źródłową, pierwsze nazwane parametry i sprawdzenie reakcji szkicu na zmianę.",
+        "ready": false,
+        "id": "2.9"
+      },
+      {
+        "id": "2.10",
         "title": "Projekt: płytka montażowa",
         "ready": false
       }
@@ -140,7 +170,13 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "4.4",
+        "title": "Planowanie operacji i podstawy wydruku",
+        "description": "Wybór płaszczyzny i kolejności operacji, prosty model pod kątem orientacji druku, pierwszy podgląd w slicerze, weryfikacja wymiarów.",
+        "ready": false,
+        "id": "4.4"
+      },
+      {
+        "id": "4.5",
         "title": "Projekt: brelok",
         "ready": false
       }
@@ -166,7 +202,19 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "5.4",
+        "title": "Przekroje, pomiar i kontrola modelu",
+        "description": "Narzędzie Pomiar, analiza przekroju, grubość ścianki i przestrzenie wewnętrzne, kontrola otworów, minimalna odległość oraz porównanie wymiaru z założeniem.",
+        "ready": false,
+        "id": "5.4"
+      },
+      {
+        "title": "Oś czasu, edycja operacji i bezpieczne zmiany",
+        "description": "Edycja szkicu i operacji, powrót znacznikiem historii, kolejność operacji i podstawy diagnozy zależności.",
+        "ready": false,
+        "id": "5.5"
+      },
+      {
+        "id": "5.6",
         "title": "Projekt: organizer",
         "ready": false
       }
@@ -192,7 +240,13 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "6.4",
+        "title": "Próbki pasowania i kompensacja wymiarów",
+        "description": "Wzornik otworów, trzpieni i szczelin; pomiar wydruku, rozróżnienie luzu nominalnego od błędu drukarki i aktualizacja parametrów.",
+        "ready": false,
+        "id": "6.4"
+      },
+      {
+        "id": "6.5",
         "title": "Projekt: uchwyt na przewody",
         "ready": false
       }
@@ -218,7 +272,13 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "7.4",
+        "title": "Odporne modele i zmiana wymiarów",
+        "description": "Test kilku zestawów wymiarów, stabilne odniesienia do płaszczyzn i szkiców, unikanie przypadkowych zależności od krawędzi, kontrola błędów po zmianie.",
+        "ready": false,
+        "id": "7.4"
+      },
+      {
+        "id": "7.5",
         "title": "Projekt: regulowany pojemnik",
         "ready": false
       }
@@ -249,7 +309,13 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "8.5",
+        "title": "Żebra, pochylenia i przejścia kształtów",
+        "description": "Usztywnienia, pochylenia, promienie przejść i geometria cienkościenna; zastosowanie przy adapterach i obudowach.",
+        "ready": false,
+        "id": "8.5"
+      },
+      {
+        "id": "8.6",
         "title": "Projekt: adapter",
         "ready": false
       }
@@ -275,7 +341,19 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "9.4",
+        "title": "Wkładki gwintowane, nakrętki i gniazda śrub",
+        "description": "Projektowanie gniazd według rzeczywistych wymiarów elementów złącznych, dobór luzu i próbek; gwint rzeczywisty a kosmetyczny.",
+        "ready": false,
+        "id": "9.4"
+      },
+      {
+        "title": "Zawiasy, zatrzaski elastyczne i połączenia bagnetowe",
+        "description": "Podstawy geometrii zawiasu, zatrzasku, prowadzenia i ograniczenia ruchu; projektowanie z uwzględnieniem materiału.",
+        "ready": false,
+        "id": "9.5"
+      },
+      {
+        "id": "9.6",
         "title": "Projekt: obudowa z pokrywą",
         "ready": false
       }
@@ -301,7 +379,13 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "10.4",
+        "title": "Projektowanie wokół istniejącego komponentu",
+        "description": "Model referencyjny urządzenia, przestrzeń montażowa, ograniczenia ruchu, dostęp do śrub i przewodów; kontrola kolizji.",
+        "ready": false,
+        "id": "10.4"
+      },
+      {
+        "id": "10.5",
         "title": "Projekt: stojak na telefon",
         "ready": false
       }
@@ -322,12 +406,18 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "11.3",
+        "title": "Odwzorowanie konturu ze zdjęcia",
+        "description": "Wstawianie obrazu referencyjnego, kalibracja ze znanym wymiarem, perspektywa i ograniczenia pomiarów ze zdjęć.",
+        "ready": false,
+        "id": "11.3"
+      },
+      {
+        "id": "11.4",
         "title": "Siatki i modele STL",
         "ready": false
       },
       {
-        "id": "11.4",
+        "id": "11.5",
         "title": "Projekt: ergonomiczny uchwyt",
         "ready": false
       }
@@ -348,16 +438,151 @@ window.COURSE = [
         "ready": false
       },
       {
-        "id": "12.3",
+        "title": "Anizotropia, naprężenia i koncentracja obciążeń",
+        "description": "Kierunek warstw, wpływ geometrii i materiału, żebra i promienie; bez obietnic bezpieczeństwa części bez testów.",
+        "ready": false,
+        "id": "12.3"
+      },
+      {
+        "title": "Druk wieloczęściowy i projektowanie bez podpór",
+        "description": "Podział złożonego modelu, płaskie powierzchnie montażowe, mosty i nawisy, łączenie wydruków oraz minimalizacja odpadów.",
+        "ready": false,
+        "id": "12.4"
+      },
+      {
+        "id": "12.5",
         "title": "STL, 3MF i slicer",
         "ready": false
       },
       {
-        "id": "12.4",
+        "id": "12.6",
         "title": "Analiza błędów wydruków",
         "ready": false
       }
     ]
+  },
+  {
+    "title": "Rysunek techniczny i dokumentacja",
+    "description": "Czytanie i tworzenie prostych rysunków technicznych oraz weryfikacja wymiarów przed wykonaniem części. W licencji osobistej korzystamy tylko z dostępnych funkcji rysunku.",
+    "lessons": [
+      {
+        "title": "Czytanie rzutów i symboli technicznych",
+        "description": "Rzut główny, boczny, z góry, skala, linie ukryte, Ø, R, osie i podstawowe oznaczenia.",
+        "ready": false,
+        "id": "13.1"
+      },
+      {
+        "title": "Przekroje i szczegóły konstrukcyjne",
+        "description": "Interpretacja przekrojów, otworów stopniowanych i detali niewidocznych z zewnątrz.",
+        "ready": false,
+        "id": "13.2"
+      },
+      {
+        "title": "Wymiarowanie dokumentacji",
+        "description": "Wybór baz, unikanie nadmiarowych wymiarów, rozstaw otworów, tolerancje i odróżnienie szkicu od rysunku wykonawczego.",
+        "ready": false,
+        "id": "13.3"
+      },
+      {
+        "title": "Rysunek części w Fusion",
+        "description": "Utworzenie pojedynczego arkusza, rzuty i dostępne adnotacje, ograniczenia licencji osobistej; druk lub dokumentacja pomocnicza.",
+        "ready": false,
+        "id": "13.4"
+      },
+      {
+        "title": "Ćwiczenie: od rysunku do modelu",
+        "description": "Samodzielne odtworzenie części z wymiarów oraz sprawdzenie zgodności modelu z dokumentacją.",
+        "ready": false,
+        "id": "13.5"
+      }
+    ],
+    "id": 13
+  },
+  {
+    "title": "Diagnostyka i sprawna obsługa Fusion",
+    "description": "Systematyczne rozwiązywanie problemów, świadome wybieranie narzędzi i naprawianie konstrukcji bez zaczynania od początku.",
+    "lessons": [
+      {
+        "title": "Dlaczego narzędzie jest niedostępne?",
+        "description": "Aktywny obszar roboczy, aktywny komponent, tryb szkicu, typ obiektu, zaznaczenie i ograniczenia licencji.",
+        "ready": false,
+        "id": "14.1"
+      },
+      {
+        "title": "Naprawa szkiców i zerwanych rzutowań",
+        "description": "Przerwy, nadmierne więzy, brakujące odniesienia, korekta profilu i odtwarzanie zależności.",
+        "ready": false,
+        "id": "14.2"
+      },
+      {
+        "title": "Naprawa błędów osi czasu",
+        "description": "Ostrzeżenia i błędy operacji, identyfikacja pierwszej przyczyny, ponowne wskazanie odniesień i przeliczenie modelu.",
+        "ready": false,
+        "id": "14.3"
+      },
+      {
+        "title": "Problemy operacji na bryłach i siatkach",
+        "description": "Nieudane zaokrąglenia, wyciągnięcia i łączenia, zerowa grubość, otwarte siatki; alternatywne strategie i kontrola wyników.",
+        "ready": false,
+        "id": "14.4"
+      },
+      {
+        "title": "Ćwiczenie: napraw uszkodzony projekt",
+        "description": "Zestaw celowo błędnych modeli, samodzielna diagnoza i porównanie z rozwiązaniem.",
+        "ready": false,
+        "id": "14.5"
+      }
+    ],
+    "id": 14
+  },
+  {
+    "title": "Inżynieria odwrotna i części do domu",
+    "description": "Praktyczne odtwarzanie i ulepszanie istniejących przedmiotów. Każdy projekt: analiza funkcji, pomiar, model, kontrola, próbka i korekta.",
+    "lessons": [
+      {
+        "title": "Analiza funkcji i odtwarzanie brakującej geometrii",
+        "description": "Rozpoznanie elementów istotnych, baz montażowych, symetrii i fragmentów uszkodzonych; model referencyjny i założenia.",
+        "ready": false,
+        "id": "15.1"
+      },
+      {
+        "title": "Projekt: pokrętło lub zaślepka meblowa",
+        "description": "Pomiar średnic, płaszczyzn i gniazda osi; model parametryczny, próbka pasowania i weryfikacja.",
+        "ready": false,
+        "id": "15.2"
+      },
+      {
+        "title": "Projekt: redukcja do odkurzacza",
+        "description": "Pomiar średnic i głębokości osadzenia, obrót lub przejście profili, grubość ścianki i kontrola dopasowania.",
+        "ready": false,
+        "id": "15.3"
+      },
+      {
+        "title": "Projekt: uchwyt dopasowany do urządzenia",
+        "description": "Pomiar obrysu, przestrzeni i punktów mocowania; obudowa referencyjna, dostęp do złączy, tolerancje i montaż.",
+        "ready": false,
+        "id": "15.4"
+      },
+      {
+        "title": "Projekt: zatrzask lub klips użytkowy",
+        "description": "Odtworzenie funkcji połączenia, materiał, kierunek warstw, test próbki oraz poprawa geometrii.",
+        "ready": false,
+        "id": "15.5"
+      },
+      {
+        "title": "Projekt: modyfikacja istniejącego modelu STEP lub STL",
+        "description": "Różnice bryła–siatka, pomiar i zmiana wybranej geometrii z użyciem dostępnych funkcji licencji osobistej.",
+        "ready": false,
+        "id": "15.6"
+      },
+      {
+        "title": "Samodzielna naprawa przedmiotu z domu",
+        "description": "Wybór niekrytycznej części, własny plan, pomiar i projekt bez pełnej instrukcji, konsultacja i walidacja.",
+        "ready": false,
+        "id": "15.7"
+      }
+    ],
+    "id": 15
   },
   {
     "title": "Projekt końcowy: modułowa stacja biurkowa",
@@ -367,52 +592,52 @@ window.COURSE = [
         "title": "Założenia i pomiary stanowiska",
         "description": "Pomiar biurka, telefonu z etui, przewodów i dostępnego miejsca. Dokumentacja wymiarów i wymagania użytkowe.",
         "ready": false,
-        "id": "13.1"
+        "id": "16.1"
       },
       {
         "title": "Koncepcja i architektura systemu",
         "description": "Szkice, wybór standardu modułowego, podział na części, analiza możliwych połączeń.",
         "ready": false,
-        "id": "13.2"
+        "id": "16.2"
       },
       {
         "title": "Parametry i model podstawy",
         "description": "Parametry użytkownika, w pełni związane szkice, siatka modułów i zmiany wymiarów bez przebudowy.",
         "ready": false,
-        "id": "13.3"
+        "id": "16.3"
       },
       {
         "title": "Wymienne moduły: organizer i przewody",
         "description": "Skorupa, szyki, otwory, wycięcia, zaokrąglenia oraz prowadnice i wymienne elementy.",
         "ready": false,
-        "id": "13.4"
+        "id": "16.4"
       },
       {
         "title": "Regulowany stojak na telefon",
         "description": "Komponenty, oś obrotu, ograniczenia ruchu, ergonomia i sprawdzanie kolizji.",
         "ready": false,
-        "id": "13.5"
+        "id": "16.5"
       },
       {
         "title": "Połączenia i kontrola dopasowania",
         "description": "Zatrzaski, prowadnice i opcjonalne śruby, próbki tolerancji, analiza montażu.",
         "ready": false,
-        "id": "13.6"
+        "id": "16.6"
       },
       {
         "title": "Optymalizacja i przygotowanie druku",
         "description": "Orientacja części, ścianki i wzmocnienia, podpory, eksport 3MF/STL i podgląd w slicerze.",
         "ready": false,
-        "id": "13.7"
+        "id": "16.7"
       },
       {
         "title": "Prototyp, poprawki i finalny projekt",
         "description": "Wspólna ocena, pomiar wydruku, korekty parametrów i dokumentacja końcowa. Jeśli drukarka nie jest jeszcze dostępna: kontrola cyfrowa i plan testów fizycznych.",
         "ready": false,
-        "id": "13.8"
+        "id": "16.8"
       }
     ],
-    "id": 13
+    "id": 16
   }
 ];
 window.LESSONS = {};
