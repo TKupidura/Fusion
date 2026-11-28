@@ -12,7 +12,7 @@ window.LESSONS['1.1'] = {
       ],
       "why": "Preferencje dotyczą domyślnego zachowania programu, nie geometrii jednego modelu.",
       "check": "Widzę okno Preferencje.",
-      "visual": "profile",
+      "visual": "profile-menu",
       "trouble": "Jeśli menu zniknie, kliknij ponownie ikonę profilu. Nie wybieraj ustawień konta w przeglądarce."
     },
     {
